@@ -1,4 +1,4 @@
-InsurePredict AI – Health Insurance Cost Predictor
+🏥 InsurePredict AI – Health Insurance Cost Predictor
 
 InsurePredict AI is a machine learning-based web application that predicts estimated health insurance costs using personal, financial, lifestyle, and medical information.
 
